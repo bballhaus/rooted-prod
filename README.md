@@ -17,3 +17,11 @@ This is the product repo for Team 10 (Geckos), Stanford CS 177, Fall 2026. It ho
 | Drive a coding agent well | [docs/engineering/agent-workflow.md](docs/engineering/agent-workflow.md) |
 | Open a PR | [CONTRIBUTING.md](CONTRIBUTING.md) |
 | Work with a coding agent | [AGENTS.md](AGENTS.md), which Claude Code, Codex, Cursor and most other agents load automatically |
+
+## Final pitch
+
+The team's final deliverables for CS 177, December 2026:
+
+- [Pitch deck](docs/pitch/rooted-final-pitch-deck.pdf) (PDF, 14 slides)
+- [Demo video](docs/pitch/rooted-demo.mp4) (70 seconds)
+- Prototype: [rooted-cs177.vercel.app](https://rooted-cs177.vercel.app/)
